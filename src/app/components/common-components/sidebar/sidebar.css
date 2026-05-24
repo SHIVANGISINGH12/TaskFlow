@@ -1,0 +1,137 @@
+.sidebar {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #07193b;
+}
+
+.top-section {
+  height: 10%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-heading {
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.logo-heading ion-icon {
+  font-size: 3rem;
+  margin-right: 0.8rem;
+  color: #7e61ff;
+  background-color: white;
+  border-radius: .5rem;
+}
+
+.logo-heading h1 {
+  font-size: 2.5rem;
+  letter-spacing: 0.1rem;
+}
+
+.middle-section {
+  /* border: 2px solid hotpink; */
+  height: 80%;
+  width: 100%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.middle-section .options{
+  width: 80%;
+  height: 8%;
+ 
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 2.4rem;
+  border-radius: .8rem;
+  cursor: pointer;
+  transition: background-color .2s;
+}
+
+.middle-section .options:hover{
+ background-color: #7b40ee;
+}
+
+.icon{
+  height: 5rem;
+  width: 4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 1rem;
+  font-size: 2rem;
+}
+
+.icon-option {
+  height: 5rem;
+  width: 8rem;
+  margin-left: .5rem;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  font-size: 1.4rem;
+  letter-spacing: .08rem;
+}
+
+.bottom-section {
+  width: 100%;
+}
+
+.content {
+  width: 80%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top: 1px solid rgb(183, 182, 182);
+  margin-left: 2rem;
+}
+
+.image {
+  width: 20%;
+  height: 60%;
+  border-radius: 100%;
+  overflow: hidden;
+}
+
+.details {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  margin-left: 0.8rem;
+  letter-spacing: 0.05rem;
+}
+
+img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: 20% 30%;
+
+}
+
+.name {
+  color: white;
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.email {
+  color: white;
+  font-size: 1rem;
+  margin-top: 0rem;
+}

@@ -1,0 +1,23 @@
+.dashboard {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  overflow-y: hidden;
+}
+
+.dashboard-left {
+  height: 100%;
+  width: 15%;
+}
+
+.dashboard-right {
+  height: 100%;
+  width: 85%;
+  background-color: #f6f7fc;
+}
+
+.page-content {
+  border: 3px solid hotpink;
+  width: 100%;
+  height: 100%;
+}
