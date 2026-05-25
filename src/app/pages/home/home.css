@@ -1,0 +1,153 @@
+.container {
+  width: 100%;
+  height: 90%;
+  padding: 0.5rem 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 7rem;
+}
+
+.left {
+  width: 64%;
+  height: 90%;
+}
+
+.top-box {
+  height: 24%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.box1,
+.box2,
+.box3,
+.box4 {
+  height: 100%;
+  width: 30%;
+  margin-right: 1rem;
+  border-radius: 0.8rem;
+  border: 1px solid #dfe0e5;
+  padding-top: 1rem;
+}
+
+.box1 {
+  background-color: #f0eefe;
+}
+
+.box1 .layer1 .icon {
+  background-color: #8257e8;
+  color: white;
+}
+
+.box2 {
+  background-color: #fef5ec;
+}
+
+.box2 .layer1 .icon {
+  background-color: #fd8506;
+  color: white;
+}
+
+.box3 {
+  background-color: #eefaf6;
+}
+
+.box3 .layer1 .icon {
+  background-color: #08be64;
+  color: white;
+}
+
+.box4 {
+  background-color: #eaf5fd;
+}
+
+.box4 .layer1 .icon {
+  background-color: #4aa1f3;
+  color: white;
+}
+
+.layer1 {
+  height: 40%;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.layer1 .icon {
+  height: 55px;
+  width: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2.4rem;
+  border-radius: 0.6rem;
+}
+
+.layer1 p {
+  font-size: 1.4rem;
+  color: #152144;
+}
+
+.layer2 {
+  width: 100%;
+  height: 60%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.layer2 h1 {
+  font-size: 3.2rem;
+  color: #152144;
+  margin-left: 2.5rem;
+}
+
+.bottom-box {
+  height: 74%;
+  width: 100%;
+  border-radius: 0.8rem;
+  border: 1px solid #dfe0e5;
+  background-color: white;
+}
+
+/************* RIGHT BOX ******************/
+.right {
+  width: 32%;
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+}
+
+.right .calendar,
+.right .upcoming-tasks {
+  width: 100%;
+  height: 50%;
+}
+
+.right .calendar {
+  background-color: white;
+  border-radius: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+.upcoming-tasks {
+  background-color: white;
+  border-radius: 0.8rem;
+  padding: 0.5rem 2rem;
+}
+
+.upcoming-tasks .heading {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.2rem;
+}
+
+.view-all {
+  color: #8053ea;
+  cursor: pointer;
+}

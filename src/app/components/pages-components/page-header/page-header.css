@@ -1,0 +1,67 @@
+.container {
+  width: 100%;
+  height: 10%;
+  padding: 0.8rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left {
+  height: 100%;
+  width: 20%;
+}
+
+h1 {
+  margin-bottom: 0.7rem;
+  color: #0e1233;
+  letter-spacing: 0.1rem;
+}
+
+.container p {
+  font-size: 1.2rem;
+  margin-top: 0;
+  color: #8a92ad;
+  letter-spacing: 0.03rem;
+}
+
+.right {
+  height: 100%;
+  width: 20%;
+  /* border: 1px solid green; */
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.btn {
+  width: 50%;
+  height: 50%;
+  font-size: 1.4rem;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border: 1px solid #dfe0e5;
+  padding: 0rem 0.6rem;
+  background-color: #f6f6fd;
+  color: #12144c;
+  border-radius: 0.8rem;
+  cursor: pointer;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  transition: transform 0.2s;
+}
+
+.btn p {
+  font-size: 1.5rem;
+  margin: 0;
+  color: #12144c;
+}
+
+ion-icon {
+  font-size: 1.6rem;
+  margin-bottom: -3px;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
